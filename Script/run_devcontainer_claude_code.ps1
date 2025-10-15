@@ -8,7 +8,7 @@
     directory of your project and assumes the script is located in a 'Script' subdirectory.
 
 .PARAMETER Backend
-    Specifies the container backend to use. Valid values are 'docker' or 'podman'.
+    Specifies the container backend to use. Valid values are 'docker' or 'podman'....
 
 .EXAMPLE
     .\Script\run_devcontainer_claude_code.ps1 -Backend docker
